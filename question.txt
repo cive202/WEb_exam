@@ -1,0 +1,12 @@
+Chapter -2
+
+Describe how to design a dynamic form using JavaScript: live validation (email, password, Confirm password), enabling/disabling submit button.
+
+Create a simple calculator page. Create two <input type="number"> fields: Number 1 and Number 2. When a button is clicked, perform addition. Use JavaScript to read the values from the inputs. Display the result inside a <div> or <p> with id result, and show the result in bold font using inline css. If any field is empty, show a message: "Please enter both numbers."
+
+Chapter -1
+
+Explain the structure of an HTML5 document. Use examples like header, nav, main, section,--- article, aside, footer and show how they improve SEO and readability. Describe the purpose of <!DOCTYPE html>, <html>, <head>, <meta>, <title>, and <body>.
+
+
+Describe the CSS box model with diagram. Explain how box-sizing affects the layout.Explain Responsive Web Design and methods to make a website responsive. (explain method using css and bootstrap). 3+2+3 = 8

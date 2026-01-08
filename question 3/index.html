@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form id="form">
+  <input type="email" id="email" placeholder="Email"><br><br>
+  <input type="password" id="password" placeholder="Password"><br><br>
+  <input type="password" id="confirmPassword" placeholder="Confirm Password"><br><br>
+  <button id="submit" disabled>Submit</button>
+</form>
+
+<script>
+  const email = document.getElementById("email");
+  const password = document.getElementById("password");
+  const confirmPassword = document.getElementById("confirmPassword");
+  const submit = document.getElementById("submit");
+
+  function validate() {
+    if (
+      email.value.length >= 6 &&
+      password.value.length >= 6 &&
+      password.value === confirmPassword.value
+    ) {
+      submit.disabled = false;
+    } else {
+      submit.disabled = true;
+    }
+  }
+
+  email.addEventListener("input", validate);
+  password.addEventListener("input", validate);
+  confirmPassword.addEventListener("input", validate);
+
+  document.getElementById("form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    alert("Form submitted successfully!");
+  });
+</script>
+
+</body>
+</html>
